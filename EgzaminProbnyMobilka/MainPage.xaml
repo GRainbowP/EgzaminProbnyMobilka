@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="EgzaminProbnyMobilka.MainPage">
+
+    <ScrollView Margin="20">
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Label Text="Właściwości czcionki" FontSize="Title" FontAttributes="Bold" HorizontalOptions="CenterAndExpand" BackgroundColor="#558B2F" />
+            <Label x:Name="fontSize" Text="Rozmiar: " FontSize="Medium" />
+            <Slider x:Name="fontSlider" Maximum="40" Minimum="0" ValueChanged="fontSlider_ValueChanged"/>
+            <Label x:Name="quote" Text="Dzień dobry" />
+
+            <Button x:Name="nextQoute" Text=">>" FontAttributes="Bold" HorizontalOptions="Fill" BackgroundColor="#558B2F" Clicked="nextQoute_Clicked"/>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
